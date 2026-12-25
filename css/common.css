@@ -1,0 +1,94 @@
+:root {
+  --primary-brand-color: #4d5ae5;
+  --pressed-state-color: #404bbf;
+  --primary-dark-color: #2e2f42;
+  --primary-success-color: #31d0aa;
+  --primary-text-color: #434455;
+  --subtle-text-color: #8e8f99;
+  --accent-color: #e7e9fc;
+  --primary-light-color: #f4f4fd;
+  --modal-overlay-color: #2e2f4266;
+  --hero-image-background-color: #2e2f42b2;
+  --white-color: #ffffff;
+  --modal-background-color: #fcfcfc;
+}
+
+body {
+  font-family: Roboto;
+  background-color: var(--white-color);
+  color: var(--primary-text-color);
+  font-size: 16px;
+  letter-spacing: 2%;
+  line-height: 24px;
+  font-weight: 700;
+}
+
+ul {
+  list-style-type: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--primary-dark-color);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: 2%;
+  line-height: 60px;
+  font-weight: 700;
+  text-align: center;
+}
+
+h2 {
+  font-size: 36px;
+  letter-spacing: 2%;
+  font-weight: 700;
+  text-align: center;
+}
+
+h3 {
+  font-size: 20px;
+  letter-spacing: 2%;
+  font-weight: 500;
+}
+
+.link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.link:hover,
+.link:focus,
+.link:active {
+  color: var(--primary-brand-color);
+}
+
+.link:active {
+  text-decoration: underline;
+}
+
+.btn {
+  background-color: var(--primary-brand-color);
+  color: var(--white-color);
+  cursor: pointer;
+}
+.btn:hover,
+.btn:focus {
+  background-color: var(--pressed-state-color);
+}
+
+.logo {
+  font-size: 18px;
+  color: var(--primary-dark-color);
+  font-family: Raleway;
+  text-transform: uppercase;
+}
+
+.logo-web {
+  color: var(--primary-brand-color);
+}

@@ -1,0 +1,7 @@
+.hero-title {
+  color: var(--white-color);
+}
+
+#hero {
+  background-color: var(--primary-dark-color);
+}

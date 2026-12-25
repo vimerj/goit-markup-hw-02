@@ -1,0 +1,12 @@
+#team {
+  background-color: var(--primary-light-color);
+}
+
+.team-card {
+  background-color: var(--white-color);
+  text-align: center;
+}
+
+.team-card img {
+  display: block;
+}

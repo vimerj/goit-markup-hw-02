@@ -1,0 +1,8 @@
+#footer {
+  color: var(--white-color);
+  background-color: var(--primary-dark-color);
+}
+
+#footer .logo {
+  color: var(--primary-light-color);
+}
