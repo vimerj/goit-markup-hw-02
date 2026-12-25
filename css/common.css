@@ -58,6 +58,8 @@ h3 {
 }
 
 .link {
+  line-height: 24px;
+  font-weight: 500;
   text-decoration: none;
   color: inherit;
 }
