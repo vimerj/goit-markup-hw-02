@@ -84,6 +84,7 @@ h3 {
 
 .logo {
   font-size: 18px;
+  font-weight: 700;
   color: var(--primary-dark-color);
   font-family: Raleway;
   text-transform: uppercase;
