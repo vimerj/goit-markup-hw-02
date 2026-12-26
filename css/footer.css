@@ -3,6 +3,9 @@
   background-color: var(--primary-dark-color);
 }
 
-.footer .logo {
+.footer .logo,
+.footer .logo:hover,
+.footer .logo:focus,
+.footer .logo:active {
   color: var(--primary-light-color);
 }
