@@ -2,6 +2,6 @@
   color: var(--white-color);
 }
 
-#hero {
+.hero {
   background-color: var(--primary-dark-color);
 }

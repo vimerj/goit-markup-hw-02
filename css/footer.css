@@ -1,8 +1,8 @@
-#footer {
-  color: var(--white-color);
+.footer {
+  color: var(--primary-light-color);
   background-color: var(--primary-dark-color);
 }
 
-#footer .logo {
+.footer .logo {
   color: var(--primary-light-color);
 }
