@@ -76,18 +76,9 @@ h3 {
   text-decoration: underline;
 }
 
-.btn {
-  font-size: 16px;
-  line-height: 1.5;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  background-color: var(--primary-brand-color);
-  color: var(--white-color);
-  cursor: pointer;
-}
-.btn:hover,
-.btn:focus {
-  background-color: var(--pressed-state-color);
+.contacts {
+  font-weight: 400;
+  color: var(--primary-text-color);
 }
 
 .logo {
@@ -102,4 +93,18 @@ h3 {
 
 .logo-web {
   color: var(--primary-brand-color);
+}
+
+.btn {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  background-color: var(--primary-brand-color);
+  color: var(--white-color);
+  cursor: pointer;
+}
+.btn:hover,
+.btn:focus {
+  background-color: var(--pressed-state-color);
 }
